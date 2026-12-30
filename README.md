@@ -1,6 +1,6 @@
 # Pseudo-APIs
 
-**How to turn a website with no API into a sorta-API — safely, with a human in the loop.**
+**How to turn a website with no API into a pseudo-API — safely, with a human in the loop.**
 
 > Concept by **Afraz Hossain**, nine-year-old builder of **Axlion**, his personal AI app.
 > Purpose: Grolo Cloud (Axlion's video generation) needed an API where none existed.

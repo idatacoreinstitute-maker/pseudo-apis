@@ -271,5 +271,7 @@ before the card. The tap is the trust boundary.
 
 ## License
 
-MIT — see [LICENSE](LICENSE). Build your own pseudo-API, keep the human in
+CC BY 4.0 — see [LICENSE](LICENSE). Anyone can use this anywhere and remix it
+any way, with one single easy condition: credit Afraz Hossain. Build your own
+pseudo-API, keep the human in
 the loop, and show your receipts.
